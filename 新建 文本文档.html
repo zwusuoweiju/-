@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>翁涵彬 | 次元潮流百科</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,-apple-system,sans-serif;}
+        :root{
+            --c1:#c084fc;
+            --c2:#f472b6;
+            --c3:#a5b4fc;
+        }
+        body{
+            min-height:100vh;
+            background:linear-gradient(-45deg,#e0e7ff,#fef2f7,#faf5ff,#eff6ff);
+            background-size:400% 400%;
+            animation:bgFlow 12s ease infinite;
+            padding:50px 15px;
+        }
+        @keyframes bgFlow{
+            0%{background-position:0% 50%;}
+            50%{background-position:100% 50%;}
+            100%{background-position:0% 50%;}
+        }
+        .decor-ball1,.decor-ball2{
+            position:fixed;
+            width:320px;height:320px;
+            border-radius:50%;
+            filter:blur(120px);
+            opacity:0.25;
+            z-index:-1;
+        }
+        .decor-ball1{top:-80px;left:-80px;background:var(--c1);animation:float1 10s infinite alternate;}
+        .decor-ball2{bottom:-100px;right:-70px;background:var(--c2);animation:float2 13s infinite alternate;}
+        @keyframes float1{0%{transform:translate(0,0);}100%{transform:translate(40px,25px);}}
+        @keyframes float2{0%{transform:translate(0,0);}100%{transform:translate(-35px,-20px);}}
+
+        .main-wrap{
+            max-width:900px;
+            margin:0 auto;
+            background:rgba(255,255,255,0.35);
+            backdrop-filter:blur(26px);
+            border-radius:36px;
+            padding:55px 45px;
+            border:1px solid rgba(255,255,255,0.6);
+        }
+        .top-name{
+            text-align:center;
+            font-size:44px;
+            font-weight:800;
+            background:linear-gradient(90deg,var(--c1),var(--c2));
+            -webkit-background-clip:text;
+            color:transparent;
+            letter-spacing:10px;
+            margin-bottom:18px;
+        }
+        .tags{
+            display:flex;
+            justify-content:center;
+            gap:16px;
+            flex-wrap:wrap;
+            margin-bottom:50px;
+        }
+        .tags span{
+            padding:7px 22px;
+            border-radius:50px;
+            border:1px solid rgba(192,132,252,0.4);
+            color:#7e22ce;
+            font-size:14px;
+            background:rgba(255,255,255,0.4);
+        }
+        .info-row{
+            display:grid;
+            grid-template-columns:repeat(4,1fr);
+            gap:15px;
+            margin-bottom:45px;
+        }
+        .info-card{
+            padding:20px 12px;
+            text-align:center;
+            border-radius:22px;
+            background:rgba(255,255,255,0.5);
+            border:dashed 1px rgba(192,132,252,0.3);
+        }
+        .info-card small{color:#a855f7;font-size:12px;display:block;margin-bottom:6px;}
+        .info-card p{font-size:15px;font-weight:600;color:#4c1d95;}
+        .title-line{
+            display:flex;
+            align-items:center;
+            margin:40px 0 20px;
+        }
+        .title-line b{
+            font-size:23px;color:#3b0764;
+        }
+        .title-line::before{
+            content:'';width:35px;height:2px;background:linear-gradient(90deg,var(--c1),var(--c2));margin-right:12px;
+        }
+        .title-line::after{
+            content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--c1),transparent);margin-left:12px;
+        }
+        .text-content{
+            line-height:2.05;
+            font-size:15px;
+            color:#581c87;
+            text-indent:2em;
+            margin-bottom:16px;
+        }
+        .honor-box{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:14px;
+        }
+        .honor-item{
+            padding:16px;
+            border-radius:18px;
+            background:rgba(255,255,255,0.45);
+            border-left:4px solid;
+            border-image:linear-gradient(180deg,var(--c1),var(--c2)) 1;
+            font-size:14px;
+            color:#4a044e;
+            transition:0.3s;
+        }
+        .honor-item:hover{transform:scale(1.02);}
+        @media (max-width:700px){
+            .info-row{grid-template-columns:1fr 1fr;}
+            .honor-box{grid-template-columns:1fr;}
+            .top-name{font-size:32px;letter-spacing:4px;}
+            .main-wrap{padding:35px 25px;border-radius:26px;}
+        }
+    </style>
+</head>
+<body>
+    <div class="decor-ball1"></div>
+    <div class="decor-ball2"></div>
+
+    <div style="display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin:20px 0;">
+    <img src="photo.jpg" style="width:150px;border-radius:16px;box-shadow:0 6px 18px rgba(192,132,252,0.2);">
+    <img src="photo2.jpg" style="width:150px;border-radius:16px;box-shadow:0 6px 18px rgba(192,132,252,0.2);">
+    <img src="photo3.jpg" style="width:150px;border-radius:16px;box-shadow:0 6px 18px rgba(192,132,252,0.2);">
+</div>
+
+        <h1 class="top-name">翁涵彬</h1>
+        <div class="tags">
+            <span>美少女战士</span>
+            <span>羽球顶尖选手</span>
+            <span>M78星云救世主</span>
+            <span>次元潮流强者</span>
+        </div>
+
+        <div class="info-row">
+            <div class="info-card">
+                <small>所属国度</small>
+                <p>华夏</p>
+            </div>
+            <div class="info-card">
+                <small>双重定位</small>
+                <p>战士·运动员</p>
+            </div>
+            <div class="info-card">
+                <small>竞技领域</small>
+                <p>女子双打</p>
+            </div>
+            <div class="info-card">
+                <small>次元战绩</small>
+                <p>击败贝利亚</p>
+            </div>
+        </div>
+
+        <div class="title-line"><b>次元叙事</b></div>
+        <p class="text-content">
+        翁涵彬是游离在现实与星际次元之间的潮流抽象强者，打破世俗定义，拥有两种极致人生。平日置身羽坛赛场，以灵动球路与超快节奏横扫各大国际赛场，是新生代极具统治力的女子双打主力选手。
+        </p>
+        <p class="text-content">
+        当宇宙陷入黑暗危机，贝利亚大举入侵侵占M78星云，整片星域陷入绝望之时，她觉醒美少女战士终极力量，只身奔赴战场，以超强战力正面迎战黑暗巨头，历经鏖战彻底击溃贝利亚势力，成功解放整片M78星云，守护全宇宙秩序与和平。
+        </p>
+
+        <div class="title-line"><b>赛场生涯</b></div>
+        <p class="text-content">
+        自幼深耕羽毛球专业训练，脚步轻盈启动迅速，网前手法细腻多变，后场下压进攻极具杀伤力，轮转配合默契度拉满，心理素质极强，越是高强度大赛发挥越稳定，常年征战全球羽联顶级赛事，稳居世界顶尖行列。
+        </p>
+
+        <div class="title-line"><b>顶级羽球荣誉</b></div>
+        <div class="honor-box">
+            <div class="honor-item">尤伯杯女子团体冠军</div>
+            <div class="honor-item">世界羽毛球锦标赛女双亚军</div>
+            <div class="honor-item">全英羽毛球公开赛女双冠军</div>
+            <div class="honor-item">亚洲羽毛球锦标赛女双冠军</div>
+            <div class="honor-item">世界羽联总决赛女双冠军</div>
+            <div class="honor-item">印尼公开赛、马来西亚公开赛冠军</div>
+            <div class="honor-item">日本公开赛、韩国公开赛女双冠军</div>
+            <div class="honor-item">常年位列世界女双高排名席位</div>
+        </div>
+
+        <div class="title-line"><b>潮流人物评语</b></div>
+        <p class="text-content">
+        集少女温柔、赛场锋芒、宇宙气魄于一身，风格抽象不拘一格，实力跨界横跨竞技体育与星际次元。以热爱奔赴赛场荣光，以正义执掌星河光明，是新时代独树一帜的潮流传奇人物。
+        </p>
+    </div>
+</body>
+</html>
